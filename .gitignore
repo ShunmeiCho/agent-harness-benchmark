@@ -1,0 +1,32 @@
+# secrets
+.env
+.env.*
+**/secrets/
+**/*.key
+**/*.pem
+**/credentials*
+**/token*
+
+# obsidian (must never leak)
+.obsidian/
+**/.obsidian/
+
+# build / venv
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
+
+# raw logs (selective promote only)
+**/logs/
+**/*.log
+**/tmux-*.log
+**/bash_history*
+**/.bash_history
+**/traces-raw/
+
+# OS
+.DS_Store
+Thumbs.db

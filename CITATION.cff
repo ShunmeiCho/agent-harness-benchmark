@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Agent Harness Benchmark"
+message: "If you use this work, please cite it as below."
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Junming
+    orcid: ""
+repository-code: "https://github.com/ShunmeiCho/agent-harness-benchmark"
+license: MIT
+date-released: 2026-05-18
+abstract: >
+  Comparison study of agent harness implementations.
+  Work in progress.
